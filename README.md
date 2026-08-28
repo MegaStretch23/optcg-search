@@ -18,15 +18,15 @@ hotlinking official art is deliberately not done here.
 ## Build
 
 ```
-uv run build.py                 # cache -> site/
+uv run build.py                 # cache -> docs/
 uv run build.py --selfcheck     # field-projection check
 uv run build.py --cache <path>  # alternate cache location
 ```
 
-`site/` is fully generated: `cards.json` (minified, ~900 KB) plus the three static
-files copied from `src/`. Edit `src/`, never `site/`.
+`docs/` is fully generated: `cards.json` (minified, ~900 KB) plus the three static
+files copied from `src/`. Edit `src/`, never `docs/`.
 
 ## Serve
 
-Any static host. `site/` is plain HTML/CSS/JS with one `fetch` for `cards.json` —
+Any static host. `docs/` is plain HTML/CSS/JS with one `fetch` for `cards.json` —
 no framework, no build step at runtime.
